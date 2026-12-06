@@ -5,6 +5,7 @@ import About from './About';
 import Articles from './Articles';
 import NotFound from './NotFound';
 import ArticleDetail from './ArticleDetail';
+import './App.css';
 
 function App() {
   return (
